@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>تحكم باليد</title>
+<style>
+  body { display: flex; flex-direction: column; align-items: center; font-family: sans-serif; }
+  video { transform: scaleX(-1); } /* انعكاس الكاميرا */
+  #keyboard { display: none; margin-top: 20px; }
+  .key { display: inline-block; padding: 15px 20px; margin: 5px; border: 1px solid #333; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>تحكم باليد</h1>
+<video id="video" width="640" height="480" autoplay></video>
+<div id="keyboard">
+  <div class="key">1</div>
+  <div class="key">2</div>
+  <div class="key">3</div>
+  <div class="key">4</div>
+  <div class="key">5</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
